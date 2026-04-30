@@ -1,0 +1,2 @@
+# Calibrating-audio-signals-to-sounds-pressure-levels-
+This code calibrates an audio file to SPLs in A-weighitng and third octave bands. Calibration method was evaluated by comparing with a Class 1 sound level meter, and the results are sufficient. The code is suitable for calibrating noise recording (e.g. wind turbine noise). This code is adapted from octave in MATLAB, some modification was applied.
